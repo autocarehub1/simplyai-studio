@@ -194,6 +194,15 @@ export default function ServicesPage() {
               >
                 Book a Free Demo Call →
               </Link>
+
+              <div className="mt-6 rounded-xl p-4 border border-gray-border bg-cream flex items-start gap-3">
+                <span className="text-xl flex-shrink-0" aria-hidden="true">🌐</span>
+                <p className="text-sm leading-relaxed text-gray-text">
+                  <strong className="text-navy">Need a site too?</strong> Bundle a Starter
+                  Website for just <strong className="text-gold">$499</strong> when you sign
+                  up for voice agent service — half the $999 standalone price below.
+                </p>
+              </div>
             </Reveal>
             <ul className="flex flex-col gap-3 rounded-2xl p-7 border border-gold bg-[rgba(201,146,42,0.05)]">
               {voiceFeatures.map((f, i) => (
@@ -213,9 +222,13 @@ export default function ServicesPage() {
           <div className="text-xs font-bold uppercase tracking-widest mb-2 text-gold">
             Websites &amp; Automation
           </div>
-          <h2 className="font-serif text-3xl md:text-4xl font-bold leading-tight tracking-tight mb-10 text-navy">
+          <h2 className="font-serif text-3xl md:text-4xl font-bold leading-tight tracking-tight mb-3 text-navy">
             Need a Website Too?
           </h2>
+          <p className="text-base leading-relaxed mb-10 max-w-lg text-gray-text">
+            Standalone pricing below. Already signing up for the voice agent? Bundle a
+            Starter Website for $499 instead — see above.
+          </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {packages.map((pkg, i) => (
